@@ -41,7 +41,7 @@ function toggleTheme() {
 
       <section class="row g-4">
         <div class="col-md-4">
-          <div class="card h-100">
+          <div class="card">
             <div class="card-body">
               <h2 class="h5 card-title">Composition API</h2>
               <p class="card-text text-muted">Reactive composables from <code>boodoo/vue</code>.</p>
@@ -49,7 +49,7 @@ function toggleTheme() {
           </div>
         </div>
         <div class="col-md-4">
-          <div class="card h-100">
+          <div class="card">
             <div class="card-body">
               <h2 class="h5 card-title">Design Tokens</h2>
               <p class="card-text text-muted">Shared spacing, color, and typography tokens.</p>
@@ -57,7 +57,7 @@ function toggleTheme() {
           </div>
         </div>
         <div class="col-md-4">
-          <div class="card h-100">
+          <div class="card">
             <div class="card-body">
               <h2 class="h5 card-title">Dark Mode</h2>
               <p class="card-text text-muted">Runtime theme switching with zero rebuilds.</p>
