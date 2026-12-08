@@ -3,7 +3,7 @@ import { ref } from 'vue';
 import { useDisclosure } from 'boodoo/vue';
 
 const dark = ref(false);
-const { isOpen, toggle } = useDisclosure(false);
+const { isOpen, toggle } = useDisclosure();
 
 function toggleTheme() {
   dark.value = !dark.value;
