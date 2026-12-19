@@ -1,0 +1,32 @@
+{
+    "name":  "boodoo-starter-vue",
+    "version":  "1.0.0",
+    "description":  "Vue starter template integrated with the Boodoo Framework design system.",
+    "layer":  "multi-page-template",
+    "stacks":  [
+                   "vue"
+               ],
+    "repository":  "https://github.com/prashmaybe/boodoo-starter-vue",
+    "boodooVersion":  "\u003e=1.0.0",
+    "license":  "MIT",
+    "keywords":  [
+                     "starter",
+                     "vue",
+                     "vite",
+                     "template"
+                 ],
+    "dependencies":  {
+
+                     },
+    "files":  [
+                  {
+                      "path":  "index.html",
+                      "stack":  "vue"
+                  }
+              ],
+    "author":  {
+                   "name":  "Boodoo Framework",
+                   "github":  "prashmaybe",
+                   "url":  "https://github.com/prashmaybe"
+               }
+}
